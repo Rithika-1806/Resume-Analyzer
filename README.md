@@ -57,6 +57,9 @@ Resume Analyzer is designed to automate the process of resume evaluation. Users 
 **Access the Application:**
 
 - http://127.0.0.1:8000/
+
+**Live Website:**
+https://resume-analyser-and-skill-gap-detection-2.onrender.com
     
 ## Screenshots
 
